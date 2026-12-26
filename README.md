@@ -8,7 +8,7 @@
   [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-green.svg)](https://www.gnu.org/licenses/gpl-3.0)
   [![Open Source](https://img.shields.io/badge/Open%20Source-Yes-orange.svg)]()
 
-  *An elegant, Flask-driven security utility designed to analyze password complexity, securely encrypt credentials, and store them in an encrypted database vault.*
+  *An elegant, Flask-driven security utility designed to analyze password complexity and securely encrypt credentials.*
   
 </div>
 
