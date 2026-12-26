@@ -1,7 +1,7 @@
 <div align="center">
   
   # 🛡️ BruteShield
-  **A Password Strength Checker & Secure Vault**
+  **A Password Strength Checker**
 
   [![Python Version](https://img.shields.io/badge/Python-3.x-blue.svg)](https://python.org)
   [![Flask](https://img.shields.io/badge/Flask-Web%20GUI-lightgrey.svg)](https://flask.palletsprojects.com/)
@@ -18,7 +18,7 @@
 
 **BruteShield** is a comprehensive credential management and evaluation tool. Built with Python and powered by a Flask graphical user interface, it provides a seamless experience for testing password strength against brute-force resistance. 
 
-If a password meets the required strength thresholds, BruteShield encrypts the plaintext using strong cryptographic standards and safely commits the ciphertext to a secure database vault.
+If a password meets the required strength thresholds, BruteShield encrypts the plaintext using strong cryptographic standards and safely commits the ciphertext to passwords.txt.
 
 ---
 
